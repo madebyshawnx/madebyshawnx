@@ -12,7 +12,7 @@ I'm a product leader who builds. This page collects my cloud and cybersecurity l
 ## Start here
 
 - **[Contoso Enterprise Identity Platform](https://github.com/madebyshawnx/CyberRange/tree/main/Contoso-Enterprise-Identity-Platform):** a hybrid identity environment, from Active Directory to Entra ID, with access managed in Terraform.
-- **[Business Email Compromise Investigation](https://github.com/madebyshawnx/CyberRange/tree/main/Microsoft-365-Business-Email-Compromise-MFA-Fatigue):** following a simulated attack from repeated sign-in prompts to a fake invoice.
+- **[Business Email Compromise Investigation](https://github.com/madebyshawnx/CyberRange/tree/main/Business-Email-Compromise-Investigation):** following a simulated attack from repeated sign-in prompts to a fake invoice.
 - **[Azure Two-Tier Architecture](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/010-setting-up-a-2-tier-architecture-in-azure):** a web server and a private database server in separate subnets.
 
 All labs: **[CyberRange](https://github.com/madebyshawnx/CyberRange)** for security and identity, **[Cloud-Techniques](https://github.com/madebyshawnx/Cloud-Techniques)** for AWS and Azure.
@@ -23,27 +23,27 @@ All labs: **[CyberRange](https://github.com/madebyshawnx/CyberRange)** for secur
 |---|---|
 | [Contoso Enterprise Identity Platform](https://github.com/madebyshawnx/CyberRange/tree/main/Contoso-Enterprise-Identity-Platform) | Sign-in, access rights, hybrid identity and the identity lifecycle |
 | [Enterprise Active Directory Administration](https://github.com/madebyshawnx/CyberRange/tree/main/Active-Directory-Enterprise-Administration) | Users, file shares, Group Policy and troubleshooting |
-| [Entra ID Automation](https://github.com/madebyshawnx/CyberRange/tree/main/Automating-User-Role-Management-in-Microsoft-Entra-ID-with-PowerShell) | Users, groups and roles with PowerShell |
-| [Kerberos and SQL Service Accounts](https://github.com/madebyshawnx/CyberRange/tree/main/Active-Directory-Kerberos-Authentication-SQL-Service-Account-Security-Lab) | Getting a service account to sign in with Kerberos |
-| [Azure AD Tenant and MFA](https://github.com/madebyshawnx/CyberRange/tree/main/Azure-AD-Tenant-and-MFA-Setup) | A new tenant with multi-factor sign-in |
-| [Active Directory on Azure VMs](https://github.com/madebyshawnx/CyberRange/tree/main/configure-ad-main) | A domain controller and a client in Azure |
+| [Entra ID Automation](https://github.com/madebyshawnx/CyberRange/tree/main/Entra-ID-User-and-Role-Automation) | Users, groups and roles with PowerShell |
+| [Kerberos and SQL Service Accounts](https://github.com/madebyshawnx/CyberRange/tree/main/Kerberos-and-SQL-Service-Accounts) | Getting a service account to sign in with Kerberos |
+| [Azure AD Tenant and MFA](https://github.com/madebyshawnx/CyberRange/tree/main/Azure-AD-Tenant-and-MFA) | A new tenant with multi-factor sign-in |
+| [Active Directory on Azure VMs](https://github.com/madebyshawnx/CyberRange/tree/main/Active-Directory-on-Azure) | A domain controller and a client in Azure |
 | [Active Directory on AWS EC2](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/002-aws-ec2-configure-active-directory-adds) | A new domain on a Windows server in AWS |
 
 ## Threat detection and incident response
 
 | Lab | What it covers |
 |---|---|
-| [Business Email Compromise](https://github.com/madebyshawnx/CyberRange/tree/main/Microsoft-365-Business-Email-Compromise-MFA-Fatigue) | A Microsoft 365 mailbox takeover, step by step |
-| [Endpoint Compromise Investigation](https://github.com/madebyshawnx/CyberRange/tree/main/Enterprise-Endpoint-Compromise-Investigation-and-Attack-Reconstruction) | Rebuilding an attack from Defender XDR logs |
-| [Tor Threat Hunt](https://github.com/madebyshawnx/CyberRange/tree/main/threat-hunting-scenario) | Finding Tor Browser use on a lab machine |
-| [Password Spraying Detection](https://github.com/madebyshawnx/CyberRange/tree/main/Password-Spraying-Detection-in-Active-Directory) | Spotting one password tried on many accounts |
+| [Business Email Compromise](https://github.com/madebyshawnx/CyberRange/tree/main/Business-Email-Compromise-Investigation) | A Microsoft 365 mailbox takeover, step by step |
+| [Endpoint Compromise Investigation](https://github.com/madebyshawnx/CyberRange/tree/main/Endpoint-Compromise-Investigation) | Rebuilding an attack from Defender XDR logs |
+| [Tor Threat Hunt](https://github.com/madebyshawnx/CyberRange/tree/main/Tor-Threat-Hunt) | Finding Tor Browser use on a lab machine |
+| [Password Spraying Detection](https://github.com/madebyshawnx/CyberRange/tree/main/Password-Spraying-Detection) | Spotting one password tried on many accounts |
 | [API Behavior Monitoring](https://github.com/madebyshawnx/CyberRange/tree/main/API-Behavior-Monitoring) | A Python script that warns about odd responses |
 
 ## Vulnerability management
 
 | Lab | What it covers |
 |---|---|
-| [Vulnerability Management Program](https://github.com/madebyshawnx/CyberRange/tree/main/vulnerability-management-program--main) | A simulated program from policy to fixes, from 30 findings to 6 |
+| [Vulnerability Management Program](https://github.com/madebyshawnx/CyberRange/tree/main/Vulnerability-Management-Program) | A simulated program from policy to fixes, from 29 findings to 6 |
 | [Tenable Scans on Windows](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/008-setting-up-a-virtual-machine-and-running-tenable-vulnerability-scans-in-azure) | Scanning a Windows machine in Azure |
 | [Tenable Scans on Linux](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/009-running-vulnerability-scans-on-a-Linux-virtual-machine) | Scanning a Linux machine in Azure |
 
@@ -52,7 +52,7 @@ All labs: **[CyberRange](https://github.com/madebyshawnx/CyberRange)** for secur
 | Lab | What it covers |
 |---|---|
 | [Azure Two-Tier Architecture](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/010-setting-up-a-2-tier-architecture-in-azure) | A web tier and a private database tier |
-| [Azure Network Security Groups](https://github.com/madebyshawnx/CyberRange/tree/main/azure-network-protocols-main) | Controlling and reading traffic between machines |
+| [Azure Network Security Groups](https://github.com/madebyshawnx/CyberRange/tree/main/Azure-Network-Security-Groups) | Controlling and reading traffic between machines |
 | [Windows Server on AWS EC2](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/001-aws-ec2-launch-windows-vm-rdp) | Launching a server and connecting to it |
 | [Static Website on Azure](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/007-how-to-host-a-static-website) | Hosting a site with no server |
 
@@ -60,9 +60,9 @@ All labs: **[CyberRange](https://github.com/madebyshawnx/CyberRange)** for secur
 
 | Lab | What it covers |
 |---|---|
-| [osTicket Installation](https://github.com/madebyshawnx/CyberRange/tree/main/osticket-prereqs-main) | Building a help desk system |
-| [osTicket Setup](https://github.com/madebyshawnx/CyberRange/tree/main/post-install-config-main) | Roles, teams and response times |
-| [Ticket Lifecycle](https://github.com/madebyshawnx/CyberRange/tree/main/ticket-lifecycle-main) | Working tickets from start to finish |
+| [osTicket Installation](https://github.com/madebyshawnx/CyberRange/tree/main/osTicket-1-Installation) | Building a help desk system |
+| [osTicket Setup](https://github.com/madebyshawnx/CyberRange/tree/main/osTicket-2-Setup) | Roles, teams and response times |
+| [Ticket Lifecycle](https://github.com/madebyshawnx/CyberRange/tree/main/osTicket-3-Ticket-Lifecycle) | Working tickets from start to finish |
 | [ServiceNow Tickets with PowerShell](https://github.com/madebyshawnx/Cloud-Techniques/tree/main/Labs/005-servicenow-provision-tickets-powershell) | Creating tickets from a script |
 
 ## In progress
